@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Experiencia · Tu Salud Primero</title>
+<meta name="description" content="Casos prácticos y un simulador rápido para estimar el impacto de las citas y los recordatorios en tu clínica.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;800&display=swap">
+<link rel="stylesheet" href="estil.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ck" viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#0B7A70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
+<div class="ticker" role="region" aria-label="Novedades de salud global">
+<span class="tk-label">Novedades</span>
+<div class="tk-view" id="tk"><div class="tk-track" id="tkt"><div class="tk-set"><a href="https://www.who.int/news" target="_blank" rel="noopener"><b>OMS</b>Namibia elimina el tracoma como problema de salud pública</a><a href="https://www.who.int/news" target="_blank" rel="noopener"><b>OMS</b>Guyana avanza hasta eliminar la transmisión del VIH y la sífilis de madre a hijo</a><a href="https://www.who.int/news" target="_blank" rel="noopener"><b>OMS</b>Las vacunas de gripe de nueva generación podrían salvar millones de vidas</a><a href="https://www.who.int/news" target="_blank" rel="noopener"><b>OMS</b>Más países tienen planes contra la resistencia a antimicrobianos, pero faltan pruebas y tratamientos</a><a href="https://www.who.int/news" target="_blank" rel="noopener"><b>Salud digital</b>La OMS incorpora a la OIM a su Red Mundial de Certificación de Salud Digital</a><a href="https://theconversation.com/es-peligrosa-la-variante-perijove-de-coronavirus-que-vigila-la-oms-299106" target="_blank" rel="noopener"><b>Vigilancia</b>La OMS vigila desde el 19 nov. 2026 la variante PJ.2.1 (Perijove); según un análisis, las vacunas siguen siendo igual de eficaces</a></div><div class="tk-set" aria-hidden="true"><a tabindex="-1" href="https://www.who.int/news" target="_blank" rel="noopener"><b>OMS</b>Namibia elimina el tracoma como problema de salud pública</a><a tabindex="-1" href="https://www.who.int/news" target="_blank" rel="noopener"><b>OMS</b>Guyana avanza hasta eliminar la transmisión del VIH y la sífilis de madre a hijo</a><a tabindex="-1" href="https://www.who.int/news" target="_blank" rel="noopener"><b>OMS</b>Las vacunas de gripe de nueva generación podrían salvar millones de vidas</a><a tabindex="-1" href="https://www.who.int/news" target="_blank" rel="noopener"><b>OMS</b>Más países tienen planes contra la resistencia a antimicrobianos, pero faltan pruebas y tratamientos</a><a tabindex="-1" href="https://www.who.int/news" target="_blank" rel="noopener"><b>Salud digital</b>La OMS incorpora a la OIM a su Red Mundial de Certificación de Salud Digital</a><a tabindex="-1" href="https://theconversation.com/es-peligrosa-la-variante-perijove-de-coronavirus-que-vigila-la-oms-299106" target="_blank" rel="noopener"><b>Vigilancia</b>La OMS vigila desde el 19 nov. 2026 la variante PJ.2.1 (Perijove); según un análisis, las vacunas siguen siendo igual de eficaces</a></div></div></div>
+</div>
+<header>
+<div class="wrap bar">
+<a class="logo" href="index.html#inicio" aria-label="Tu Salud Primero, inicio"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path class="lg1" d="M15 4h8a2 2 0 0 1 2 2v7h8a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H15v-7H7v-6a2 2 0 0 1 2-2h6z" fill="none" stroke-width="3" stroke-linejoin="round"/><circle class="lg2" cx="23" cy="26" r="10" fill="var(--bg)" stroke-width="3"/><path class="lg3" d="M18.5 26l3.5 3.5 6-7" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Tu Salud Primero</a>
+<nav id="nav" aria-label="Principal"><ul>
+<li><a href="index.html#como">Cómo funciona</a></li><li><a href="index.html#beneficios">Beneficios</a></li><li><a href="index.html#planes">Planes</a></li><li><a href="experiencia.html" aria-current="page">Experiencia</a></li><li><a href="index.html#dudas">Dudas</a></li></ul></nav>
+<div class="right">
+<a class="btn sm" href="index.html#contacto">Pedir demo</a>
+<button class="burger" id="bg" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path class="l1" d="M3 5h16"/><path class="l2" d="M3 11h16"/><path class="l3" d="M3 17h16"/></svg></button>
+</div>
+</div>
+</header>
+<button class="mu" id="mu" type="button" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/></svg><span id="mut">Música: OFF</span><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span></button>
+<main>
+<section class="hero sm" id="inicio">
+<div class="wrap" style="grid-template-columns:1fr">
+<div class="center" style="max-width:720px;margin:0 auto">
+<span class="tag">Experiencia para clínicas</span>
+<h1>Mira cómo cambiaría el día a día de tu clínica</h1>
+<p class="lead" style="margin:18px auto 28px">Tres situaciones de ejemplo y un simulador rápido. Cambia los números por los tuyos y verás una estimación orientativa.</p>
+<div class="cta" style="justify-content:center"><a class="btn" href="#simulador">Ir al simulador</a><a class="btn alt" href="index.html#contacto">Volver al formulario</a></div>
+</div>
+</div>
+</section>
+
+<section class="alt" id="casos">
+<div class="wrap">
+<div class="center rv"><span class="tag">Casos prácticos</span><h2>¿Cuál se parece más a tu clínica?</h2><p class="lead">Son situaciones de ejemplo, no clientes reales.</p></div>
+<div class="tabs" role="tablist" aria-label="Tipo de clínica">
+<button class="tab" role="tab" id="tb0" aria-controls="cs0" aria-selected="true">Consulta pequeña</button>
+<button class="tab" role="tab" id="tb1" aria-controls="cs1" aria-selected="false" tabindex="-1">Clínica mediana</button>
+<button class="tab" role="tab" id="tb2" aria-controls="cs2" aria-selected="false" tabindex="-1">Policlínica</button>
+</div>
+<div class="case on" id="cs0" role="tabpanel" aria-labelledby="tb0"><div class="ph"><img src="img/caso-consulta.webp" alt="Médico atendiendo con calma a un paciente en una consulta pequeña" loading="lazy" onerror="this.style.display='none'"></div><div class="body"><h3>Una o dos especialidades</h3><dl>
+<dt>Antes</dt><dd>El teléfono suena durante la consulta y las citas olvidadas dejan huecos.</dd>
+<dt>Con Tu Salud Primero</dt><dd>El paciente reserva solo desde el móvil y recibe el aviso 24 horas antes.</dd>
+<dt>Plan que encaja</dt><dd>Plan Básico: web de reserva, panel de citas y recordatorios.</dd></dl></div></div>
+<div class="case" id="cs1" role="tabpanel" aria-labelledby="tb1" hidden><div class="ph"><img src="img/caso-clinica.webp" alt="Equipo de una clínica coordinando la agenda del día en recepción" loading="lazy" onerror="this.style.display='none'"></div><div class="body"><h3>Varias especialidades</h3><dl>
+<dt>Antes</dt><dd>Cada especialidad lleva su agenda y recepción repite avisos a mano.</dd>
+<dt>Con Tu Salud Primero</dt><dd>Una agenda ordenada por especialidad, día y estado, con avisos automáticos.</dd>
+<dt>Plan que encaja</dt><dd>Plan Medio (en definición): organización por varias especialidades.</dd></dl></div></div>
+<div class="case" id="cs2" role="tabpanel" aria-labelledby="tb2" hidden><div class="ph"><img src="img/caso-policlinica.jpeg" alt="Sala de espera luminosa de una policlínica con varios departamentos" loading="lazy" onerror="this.style.display='none'"></div><div class="body"><h3>Varios departamentos</h3><dl>
+<dt>Antes</dt><dd>Mucho volumen y poca visión de conjunto: difícil saber qué huecos quedan libres.</dd>
+<dt>Con Tu Salud Primero</dt><dd>Cada departamento tiene sus citas y la puesta en marcha se adapta a cada uno.</dd>
+<dt>Plan que encaja</dt><dd>Plan Completo (por confirmar): acompañamiento y adaptación a varios departamentos.</dd></dl></div></div>
+</div>
+</section>
+
+<section id="simulador">
+<div class="wrap">
+<div class="center rv"><span class="tag">Simulador rápido</span><h2>Estima el impacto en tu clínica</h2><p class="lead">Ajusta los datos y mira el resultado al instante.</p></div>
+<div class="sim" id="sim">
+<div class="card">
+<div class="field"><label for="tp">Tipo de clínica (punto de partida)</label><select id="tp"><option value="60">Consulta pequeña</option><option value="200" selected>Clínica mediana</option><option value="500">Policlínica con varios departamentos</option></select></div>
+<div class="field"><div class="rv-row"><label for="vo">Citas por semana</label><output id="vov">200</output></div><input id="vo" type="range" min="10" max="800" step="10" value="200"></div>
+<div class="field"><div class="rv-row"><label for="au">Citas que se pierden por olvido</label><output id="auv">10 %</output></div><input id="au" type="range" min="0" max="30" step="1" value="10"></div>
+<div class="field"><label for="va">Valor medio de una cita en € (opcional)</label><input id="va" type="number" inputmode="decimal" min="0" step="1" placeholder="Por ejemplo, el de tu clínica"></div>
+<details style="box-shadow:none"><summary>Ajustar supuestos</summary>
+<div class="field"><label for="ef">Ausencias que evita el recordatorio (%)</label><input id="ef" type="number" min="0" max="100" value="30"></div>
+<div class="field"><label for="mi">Minutos de teléfono por cita</label><input id="mi" type="number" min="0" max="60" value="5"></div>
+<div class="field"><label for="on">Reservas que pasan a online (%)</label><input id="on" type="number" min="0" max="100" value="50"></div>
+</details>
+</div>
+<div class="card res" aria-live="polite">
+<div><div class="l">Citas al mes (aprox.)</div><div class="n" id="r1">–</div></div>
+<div><div class="l">Citas perdidas al mes: ahora y con recordatorio</div>
+<div class="bar2"><i id="b1" style="width:100%;background:var(--coral)"></i></div><div class="bar2"><i id="b2" style="width:70%;background:var(--teal)"></i></div>
+<div class="n"><span id="r2">–</span> → <span id="r3">–</span></div></div>
+<div><div class="l">Ingresos que podrías recuperar al mes</div><div class="n" id="r4">–</div></div>
+<div><div class="l">Horas de teléfono liberadas al mes</div><div class="n" id="r5">–</div></div>
+<p class="sup">Estimación orientativa con tus datos y los supuestos de partida, que no proceden de estudios. Cámbialos por los de tu clínica; no es una promesa de resultados.</p>
+<a class="btn" href="index.html#contacto">Volver al formulario</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<div class="fgrid">
+<div><a class="logo" href="index.html#inicio" style="color:#fff">Tu Salud Primero</a><p style="margin-top:14px;max-width:280px">Citas en 30 segundos y recordatorio por WhatsApp para clínicas y centros médicos de Reus.</p></div>
+<div><h3>Contacto</h3><ul><li>Reus</li><li>Dirección: por confirmar</li><li>Teléfono: por confirmar</li><li>Correo: por confirmar</li></ul></div>
+<div><h3>Horarios</h3><ul><li>Horario de atención: por confirmar</li></ul></div>
+<div><h3>Enlaces rápidos</h3><ul><li><a href="index.html#como">Cómo funciona</a></li><li><a href="index.html#beneficios">Beneficios</a></li><li><a href="index.html#planes">Planes</a></li><li><a href="experiencia.html">Experiencia</a></li><li><a href="index.html#dudas">Dudas</a></li><li><a href="index.html#contacto">Pedir demo</a></li></ul></div>
+</div>
+<div class="legal" id="aviso"><b>Aviso legal y privacidad.</b> Texto pendiente de redactar con los datos legales del titular. Los datos del formulario se usarán solo para responder a tu consulta.</div>
+<p class="copy">© Tu Salud Primero · Reus · <a href="#aviso" id="la">Aviso legal y privacidad</a></p>
+</div>
+</footer>
+<script src="app.js" defer></script>
+</body>
+</html>
